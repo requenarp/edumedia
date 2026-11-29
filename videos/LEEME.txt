@@ -1,0 +1,75 @@
+=======================================================
+GUÍA DE VIDEOS - ¿QUIÉN QUIERE SER INGENIERO? (EDUMEDIA)
+=======================================================
+
+Cada video está concatenado directamente al contenido de su pregunta y a su respuesta correcta.
+Guarda tus archivos de video en esta carpeta (formato .mp4 o .webm) con los siguientes nombres:
+
+-------------------------------------------------------
+NIVEL 1: FÁCILES
+-------------------------------------------------------
+1. pregunta_css_estilos.mp4
+   - Pregunta: ¿Qué lenguaje se utiliza principalmente para dar estilos y diseño a las páginas web?
+   - Respuesta Correcta: CSS
+
+2. pregunta_etiqueta_script.mp4
+   - Pregunta: ¿Qué etiqueta de HTML se usa por estándar para incluir JS externo?
+   - Respuesta Correcta: <script>
+
+3. pregunta_extension_css.mp4
+   - Pregunta: ¿Cuál es la extensión estándar para los archivos de hojas de estilo?
+   - Respuesta Correcta: .css
+
+4. pregunta_etiqueta_enlace_a.mp4
+   - Pregunta: ¿Qué etiqueta HTML se utiliza para crear un enlace o hipervínculo?
+   - Respuesta Correcta: <a>
+
+5. pregunta_lanzamiento_javascript.mp4
+   - Pregunta: ¿En qué año se lanzó oficialmente el lenguaje JavaScript?
+   - Respuesta Correcta: 1995
+
+-------------------------------------------------------
+NIVEL 2: INTERMEDIAS
+-------------------------------------------------------
+6. pregunta_rol_javascript.mp4
+   - Pregunta: ¿Cuál es el rol principal de JavaScript en una aplicación web?
+   - Respuesta Correcta: Añadir interactividad y lógica
+
+7. pregunta_servidor_python.mp4
+   - Pregunta: ¿Qué herramienta se utilizó para levantar el servidor local de desarrollo en Python?
+   - Respuesta Correcta: http.server
+
+8. pregunta_sistema_git.mp4
+   - Pregunta: ¿Cuál es el sistema de control de versiones distribuido más popular?
+   - Respuesta Correcta: Git
+
+9. pregunta_git_push.mp4
+   - Pregunta: ¿Qué comando de Git se utiliza para enviar los cambios locales al repositorio remoto?
+   - Respuesta Correcta: git push
+
+10. pregunta_protocolo_ospf.mp4
+    - Pregunta: ¿Qué protocolo de enrutamiento dinámico opera bajo el estado de enlace (Link-State)?
+    - Respuesta Correcta: OSPF
+
+-------------------------------------------------------
+NIVEL 3: DIFÍCILES
+-------------------------------------------------------
+11. pregunta_significado_css.mp4
+    - Pregunta: ¿Qué significa la sigla CSS en el desarrollo web?
+    - Respuesta Correcta: Hojas de Estilo en Cascada
+
+12. pregunta_bd_mysql.mp4
+    - Pregunta: ¿Cuál de los siguientes gestores corresponde a una base de datos relacional?
+    - Respuesta Correcta: MySQL
+
+13. pregunta_protocolo_tcp.mp4
+    - Pregunta: ¿Qué protocolo de la capa de transporte garantiza una entrega orientada a conexión y confiable?
+    - Respuesta Correcta: TCP
+
+14. pregunta_tabla_hash.mp4
+    - Pregunta: ¿Qué estructura de datos almacena elementos en formato clave-valor eficiente?
+    - Respuesta Correcta: Tabla Hash / Diccionario
+
+15. pregunta_operador_estricto.mp4
+    - Pregunta: ¿Qué operador en JavaScript realiza una comparación estricta tanto de valor como de tipo?
+    - Respuesta Correcta: ===
